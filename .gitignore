@@ -1,0 +1,35 @@
+# Java build / IDE
+*.class
+*.jar
+*.war
+*.ear
+target/
+out/
+build/
+bin/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# OS files
+Thumbs.db
+
+# Maven
+/.mvn/
+/.settings/
+
+# Gradle
+.gradle/
+
+# Eclipse
+.classpath
+.project
+.settings/
